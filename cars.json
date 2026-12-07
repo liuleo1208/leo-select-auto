@@ -138,7 +138,17 @@
     "price": 29.9,
     "engine": "2.0",
     "description": "銀色・里程 178,801 公里・倒車顯影・影音導航・雙區恆溫空調",
-    "images": [],
+    "images": [
+      "images/camry-2.jpg",
+      "images/camry-1.jpg",
+      "images/camry-3.jpg",
+      "images/camry-4.jpg",
+      "images/camry-5.jpg",
+      "images/camry-6.jpg",
+      "images/camry-7.jpg",
+      "images/camry-8.jpg",
+      "images/camry-9.jpg"
+    ],
     "status": "在售",
     "color": "銀色",
     "mileage": 178801,

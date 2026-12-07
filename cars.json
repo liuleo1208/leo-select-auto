@@ -109,5 +109,27 @@
     "color": "白色",
     "mileage": 20870,
     "category": "進口車"
+  },
+  {
+    "name": "Honda CR-V",
+    "year": 2016,
+    "price": 36.9,
+    "engine": "待確認",
+    "description": "銀色・里程 145,506 公里・定速巡航・倒車顯影・ECON 節能模式",
+    "images": [
+      "images/crv2016-1.webp",
+      "images/crv2016-2.webp",
+      "images/crv2016-3.webp",
+      "images/crv2016-4.webp",
+      "images/crv2016-5.webp",
+      "images/crv2016-6.webp",
+      "images/crv2016-7.webp",
+      "images/crv2016-8.webp",
+      "images/crv2016-9.webp"
+    ],
+    "status": "在售",
+    "color": "銀色",
+    "mileage": 145506,
+    "category": "國產車"
   }
 ]

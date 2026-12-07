@@ -27,11 +27,23 @@
     "year": 2022,
     "price": 63.9,
     "engine": "1.2",
-    "description": "白色・原鈑原漆",
+    "description": "白色・里程 43,650 公里・原鈑原漆",
     "images": [
-      "images/chr.jpg"
+      "images/chr.jpg",
+      "images/chr-02.jpg",
+      "images/chr-03.jpg",
+      "images/chr-04.jpg",
+      "images/chr-05.jpg",
+      "images/chr-06.jpg",
+      "images/chr-07.jpg",
+      "images/chr-08.jpg",
+      "images/chr-09.jpg",
+      "images/chr-10.jpg",
+      "images/chr-11.jpg"
     ],
-    "status": "在售"
+    "status": "在售",
+    "mileage": 43650,
+    "color": "白色"
   },
   {
     "name": "Toyota RAV4",

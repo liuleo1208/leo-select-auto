@@ -1,0 +1,29 @@
+[
+  {
+    "name": "BMW 330i Sport",
+    "year": 2018,
+    "price": 108.9,
+    "engine": "2.0",
+    "description": "原鈑原漆",
+    "images": [],
+    "status": "在售"
+  },
+  {
+    "name": "Toyota C-HR 豪華小改款",
+    "year": 2022,
+    "price": 63.9,
+    "engine": "1.2",
+    "description": "白色・原鈑原漆",
+    "images": [],
+    "status": "在售"
+  },
+  {
+    "name": "Toyota RAV4",
+    "year": 2022,
+    "price": 76.9,
+    "engine": "2.0",
+    "description": "水泥綠・原鈑件・內外裝雙 A 評級",
+    "images": [],
+    "status": "在售"
+  }
+]

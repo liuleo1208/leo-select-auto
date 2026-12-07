@@ -18,7 +18,9 @@
     "price": 63.9,
     "engine": "1.2",
     "description": "白色・原鈑原漆",
-    "images": [],
+    "images": [
+      "images/chr.jpg"
+    ],
     "status": "在售"
   },
   {

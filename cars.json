@@ -65,5 +65,26 @@
       "images/rav4-hd-11.jpg"
     ],
     "status": "在售"
+  },
+  {
+    "name": "Nissan Tiida",
+    "year": 2017,
+    "price": 28.9,
+    "engine": "待確認",
+    "description": "白色・里程 137,306 公里・原鈑件",
+    "images": [
+      "images/tiida-01.jpg",
+      "images/tiida-02.jpg",
+      "images/tiida-03.jpg",
+      "images/tiida-04.jpg",
+      "images/tiida-05.jpg",
+      "images/tiida-06.jpg",
+      "images/tiida-07.jpg",
+      "images/tiida-08.jpg",
+      "images/tiida-09.jpg"
+    ],
+    "status": "在售",
+    "color": "白色",
+    "mileage": 137306
   }
 ]

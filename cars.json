@@ -131,5 +131,17 @@
     "color": "銀色",
     "mileage": 145506,
     "category": "國產車"
+  },
+  {
+    "name": "Toyota Camry",
+    "year": 2017,
+    "price": 29.9,
+    "engine": "2.0",
+    "description": "銀色・里程 178,801 公里・倒車顯影・影音導航・雙區恆溫空調",
+    "images": [],
+    "status": "在售",
+    "color": "銀色",
+    "mileage": 178801,
+    "category": "國產車"
   }
 ]

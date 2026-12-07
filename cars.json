@@ -90,5 +90,24 @@
     "color": "白色",
     "mileage": 137306,
     "category": "國產車"
+  },
+  {
+    "name": "Mercedes-Benz GLB 200",
+    "year": 2024,
+    "price": 175.8,
+    "engine": "1.332",
+    "description": "白色・里程 20,870 公里・原鈑件・七人座",
+    "images": [
+      "images/glb200-1.webp",
+      "images/glb200-2.webp",
+      "images/glb200-3.webp",
+      "images/glb200-4.webp",
+      "images/glb200-5.webp",
+      "images/glb200-6.webp"
+    ],
+    "status": "在售",
+    "color": "白色",
+    "mileage": 20870,
+    "category": "進口車"
   }
 ]

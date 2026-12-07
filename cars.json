@@ -51,9 +51,7 @@
     "price": 76.9,
     "engine": "2.0",
     "description": "水泥綠・原鈑件・內外裝雙 A 評級",
-    "images": [
-      "data:application/vnd.openai.code-mode-image;base64,XhbHpOzYRCKSznLYPPDQyg=="
-    ],
+    "images": [],
     "status": "在售"
   }
 ]

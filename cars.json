@@ -20,7 +20,8 @@
     ],
     "status": "在售",
     "color": "藍色",
-    "mileage": 22693
+    "mileage": 22693,
+    "category": "進口車"
   },
   {
     "name": "Toyota C-HR 豪華小改款",
@@ -43,7 +44,8 @@
     ],
     "status": "在售",
     "mileage": 43650,
-    "color": "白色"
+    "color": "白色",
+    "category": "進口車"
   },
   {
     "name": "Toyota RAV4",
@@ -64,7 +66,8 @@
       "images/rav4-hd-10.jpg",
       "images/rav4-hd-11.jpg"
     ],
-    "status": "在售"
+    "status": "在售",
+    "category": "進口車"
   },
   {
     "name": "Nissan Tiida",
@@ -85,6 +88,7 @@
     ],
     "status": "在售",
     "color": "白色",
-    "mileage": 137306
+    "mileage": 137306,
+    "category": "國產車"
   }
 ]

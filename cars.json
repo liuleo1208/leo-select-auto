@@ -5,7 +5,9 @@
     "price": 108.9,
     "engine": "2.0",
     "description": "藍色・里程 22,698 公里・原鈑原漆",
-    "images": [],
+    "images": [
+      "images/bmw330i.jpg"
+    ],
     "status": "在售",
     "color": "藍色",
     "mileage": 22698

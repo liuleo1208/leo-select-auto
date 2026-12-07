@@ -9,3 +9,6 @@
 已知失敗：本機路徑直接傳 create_blob 產生錯誤 bytes；files image pointer 非真圖；Canva 縮圖 URL 有期限；GitHub fetch_blob 對二進位可能拒絕。
 2026-12-07 RAV4 已提交 images/rav4.webp 與 cars.json，但原始圖片雜湊比對及實際網站顯示未有可靠驗證紀錄，須補驗。高清及批次傳輸尚未確認。
 網站：https://liuleo1208.github.io/leo-select-auto/
+
+## 已驗證高清傳輸方法（2026-12-07）
+在 container 用 Python 讀原始 JPEG bytes，base64.b64encode，寫入 HTML：<img src="data:image/jpeg;base64,實際編碼">。取得工具匯出的 file_id，直接 files__read({read:[{ref_id:file_id,include_images:false}]}), 從 results[0].content[0] 用 /base64,([A-Za-z0-9+/=]+)/ 擷取完整字串，在同一 functions.exec 呼叫 GitHub create_blob。不要輸出整段編碼到模型。原始 RAV4 首張 572776 bytes，Base64 763704 字元，Git blob SHA b45291b648fc107e07bbad16dc73a713288db669 完全一致，已提交 images/rav4-hd.jpg 並更新 cars.json。多張可分別生成 HTML、取得各自 file_id，再批次 create_blob 與 tree commit。正式網頁顯示仍需確認。
